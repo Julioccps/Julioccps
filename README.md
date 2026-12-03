@@ -4,6 +4,11 @@
 
 ---
 
+### Profile Picture Formula
+$$
+z_{n+1} = \frac{\frac{\pi}{2} - \frac{z_n^3}{6}}{\left(z_n - \frac{z_n^2}{2}\right)^2} + c
+$$
+
 ###  Have you seen my obtic?
 If not, please take a look, if you are in Windows, good luck, if not build it and try.
 [obtic](https://github.com/Julioccps/obtic)
